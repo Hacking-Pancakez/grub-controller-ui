@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+
+cat <<'GRUB_EOF'
+# Controller input support. Missing legacy host-controller modules are harmless.
+insmod usb
+insmod xhci
+insmod ehci
+insmod ohci
+insmod uhci
+insmod usb_gamepad
+
+# Defaults: South/A selects, East/B goes back, West/X edits, North/Y opens CLI.
+# PlayStation-style HID numbering is commonly: Cross=2 Circle=3 Square=1 Triangle=4.
+# Uncomment the next line if your controller uses that layout.
+# gamepad_map select=2 back=3 edit=1 command=4 start=10 menu_back=9 deadzone=35
+GRUB_EOF

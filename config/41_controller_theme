@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+
+cat <<'GRUB_EOF'
+if [ -f "$prefix/themes/controller-deck/theme.txt" ]; then
+  set theme="$prefix/themes/controller-deck/theme.txt"
+  export theme
+fi
+GRUB_EOF

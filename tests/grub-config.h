@@ -1,0 +1,5 @@
+#define PACKAGE "grub-controller-ui-test"
+#define PACKAGE_NAME "grub"
+#define PACKAGE_VERSION "test"
+#define GRUB_TARGET_CPU "x86_64"
+#define GRUB_PLATFORM "efi"

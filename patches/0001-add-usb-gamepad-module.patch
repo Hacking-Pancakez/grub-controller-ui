@@ -1,0 +1,17 @@
+diff --git a/grub-core/Makefile.core.def b/grub-core/Makefile.core.def
+--- a/grub-core/Makefile.core.def
++++ b/grub-core/Makefile.core.def
+@@ -2173,6 +2173,13 @@ module = {
+   enable = usb;
+ };
+ 
++module = {
++  name = usb_gamepad;
++  common = term/usb_gamepad.c;
++  common = term/gamepad_parser.c;
++  enable = usb;
++};
++
+ module = {
+   name = vga;
+   common = video/i386/pc/vga.c;

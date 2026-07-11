@@ -1,0 +1,85 @@
+# Controller Deck GRUB theme
+
+desktop-image: "background.png"
+desktop-color: "#07101f"
+title-text: ""
+message-color: "#e7f1ff"
+message-bg-color: "#111b31"
+terminal-font: "Unifont Regular 16"
+terminal-box: "none"
+
++ label {
+  left = 16%
+  top = 10%
+  width = 68%
+  height = 44
+  text = "CONTROLLER DECK"
+  color = "#f4f8ff"
+  font = "Unifont Regular 30"
+  align = "left"
+}
+
++ label {
+  left = 16%
+  top = 16%
+  width = 68%
+  height = 30
+  text = "Choose a system"
+  color = "#8fa5c7"
+  font = "Unifont Regular 16"
+  align = "left"
+}
+
++ boot_menu {
+  left = 18%
+  top = 27%
+  width = 64%
+  height = 42%
+  item_font = "Unifont Regular 18"
+  item_color = "#aebcd2"
+  selected_item_font = "Unifont Regular 20"
+  selected_item_color = "#58e7ff"
+  item_height = 44
+  item_padding = 12
+  item_spacing = 8
+  item_icon_space = 0
+  icon_width = 0
+  icon_height = 0
+  scrollbar = false
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 18%
+  top = 73%
+  width = 64%
+  height = 18
+  font = "Unifont Regular 12"
+  text_color = "#c7d5ea"
+  fg_color = "#58e7ff"
+  bg_color = "#25304a"
+  border_color = "#25304a"
+  text = "Booting automatically in %d seconds"
+}
+
++ label {
+  left = 16%
+  top = 86%
+  width = 68%
+  height = 30
+  text = "D-PAD / STICK   MOVE       A / CROSS   BOOT       B / CIRCLE   BACK"
+  color = "#93a7c5"
+  font = "Unifont Regular 13"
+  align = "center"
+}
+
++ label {
+  left = 16%
+  top = 91%
+  width = 68%
+  height = 24
+  text = "X / SQUARE   EDIT       Y / TRIANGLE   COMMAND LINE"
+  color = "#657999"
+  font = "Unifont Regular 11"
+  align = "center"
+}
